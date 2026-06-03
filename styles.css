@@ -1,0 +1,463 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#f4f4f4;
+}
+
+.container{
+  width:100%;
+  height:100vh;
+
+  display:flex;
+}
+
+
+.sidebar{
+  width:22%;
+  background:#ececec;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:40px 30px;
+}
+
+.profile{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.profile img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:20px;
+}
+
+.profile h2{
+  font-size:28px;
+  font-weight:700;
+}
+
+.menu{
+  list-style:none;
+
+  display:flex;
+  flex-direction:column;
+  gap:28px;
+
+  text-align:center;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#222;
+  font-size:18px;
+  font-weight:500;
+
+  transition:.3s;
+}
+
+.menu a:hover{
+  color:black;
+}
+
+.menu .active{
+  font-weight:700;
+  text-decoration:underline;
+}
+
+.newsletter{
+  width:100%;
+}
+
+.newsletter h3{
+  margin-bottom:15px;
+  text-align:center;
+}
+
+.input-box{
+  width:100%;
+  height:55px;
+
+  border:1px solid #ddd;
+  background:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 15px;
+}
+
+.input-box input{
+  border:none;
+  outline:none;
+  width:100%;
+  font-size:14px;
+}
+
+.input-box button{
+  border:none;
+  background:none;
+  font-size:18px;
+  cursor:pointer;
+  color:#888;
+}
+
+
+
+.image-side{
+  width:39%;
+  position:relative;
+}
+
+.image-side img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+
+.content{
+  width:39%;
+  background:#f7f7f7;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+
+  padding:0 70px;
+
+  position:relative;
+}
+
+.content::before{
+  content:"Louie Smith";
+
+  position:absolute;
+  top:160px;
+  left:60px;
+
+  font-size:90px;
+  font-weight:800;
+
+  color:#ececec;
+
+  z-index:0;
+}
+
+.content h3{
+  color:#bbb;
+  font-size:40px;
+  font-weight:300;
+
+  position:relative;
+  z-index:2;
+}
+
+.content h1{
+  font-size:68px;
+  line-height:1.2;
+  font-weight:800;
+
+  margin:10px 0 35px;
+
+  position:relative;
+  z-index:2;
+}
+
+.content h1 span{
+  color:black;
+}
+
+.content p{
+  font-size:21px;
+  line-height:2;
+  color:#888;
+
+  margin-bottom:40px;
+
+  position:relative;
+  z-index:2;
+}
+
+.content h4{
+  font-family:'Great Vibes', cursive;
+  font-size:58px;
+  font-weight:400;
+
+  margin-bottom:30px;
+}
+
+.socials{
+  display:flex;
+  gap:20px;
+  width: 30px;
+  height: 30px;
+  
+}
+
+.socials a{
+  width:50px;
+  height:50px;
+
+  background:white;
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  text-decoration:none;
+  color:black;
+
+  font-size:22px;
+
+  transition:.3s;
+}
+
+.socials a:hover{
+  background:black;
+  color:white;
+}
+
+
+
+@media(max-width:1200px){
+
+  .container{
+    flex-direction:column;
+    height:auto;
+  }
+
+  .sidebar,
+  .image-side,
+  .content{
+    width:100%;
+  }
+
+  .sidebar{
+    gap:50px;
+  }
+
+  .image-side{
+    height:700px;
+  }
+
+  .content{
+    padding:80px 40px;
+  }
+
+  .content h1{
+    font-size:50px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .content h1{
+    font-size:38px;
+  }
+
+  .content p{
+    font-size:16px;
+  }
+
+  .content::before{
+    font-size:50px;
+    top:120px;
+  }
+
+}
+
+
+.instagram-section{
+  width:100%;
+  background:#f3f3f3;
+
+  padding:70px 0 90px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.instagram-section h2{
+  font-size:28px;
+  letter-spacing:5px;
+  margin-bottom:50px;
+}
+
+.instagram-grid{
+  width:80%;
+
+  display:flex;
+}
+
+.instagram-grid img{
+  width:20%;
+  height:280px;
+  object-fit:cover;
+
+  transition:.4s;
+  cursor:pointer;
+}
+
+.instagram-grid img:hover{
+  opacity:.8;
+}
+
+
+
+.footer{
+  width:100%;
+  background:#1d1d1d;
+
+  display:flex;
+  justify-content:space-between;
+
+  padding:100px 140px;
+}
+
+.footer-column{
+  display:flex;
+  flex-direction:column;
+}
+
+.footer-column h3{
+  color:white;
+  font-size:28px;
+  letter-spacing:3px;
+  margin-bottom:45px;
+}
+
+
+.footer-gallery{
+  width:320px;
+
+  display:flex;
+  flex-wrap:wrap;
+}
+
+.footer-gallery img{
+  width:33.333%;
+  height:100px;
+  object-fit:cover;
+}
+
+
+
+.archives ul{
+  list-style:none;
+
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.archives li{
+  width:420px;
+
+  display:flex;
+  justify-content:space-between;
+
+  padding-bottom:18px;
+
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.archives span{
+  color:#bdbdbd;
+  font-size:20px;
+}
+
+.archives p{
+  color:white;
+  font-size:18px;
+}
+
+
+.contact{
+  width:340px;
+}
+
+.contact-item{
+  display:flex;
+  gap:20px;
+
+  margin-bottom:35px;
+}
+
+.contact-item span{
+  color:white;
+  font-size:24px;
+}
+
+.contact-item p{
+  color:#bdbdbd;
+  font-size:19px;
+  line-height:1.8;
+}
+
+
+
+@media(max-width:1200px){
+
+  .footer{
+    flex-direction:column;
+    gap:70px;
+  }
+
+  .instagram-grid{
+    flex-wrap:wrap;
+  }
+
+  .instagram-grid img{
+    width:50%;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .instagram-grid{
+    width:95%;
+  }
+
+  .instagram-grid img{
+    width:100%;
+  }
+
+  .footer{
+    padding:70px 30px;
+  }
+
+  .archives li{
+    width:100%;
+  }
+
+}
+
+
+
+.button{
+    display:flex;
+    gap:20px;
+    width: 30px;
+    height: 25px;
+}
+
+.collection h4 {
+  font-family:'Poppins', sans-serif;
+}
